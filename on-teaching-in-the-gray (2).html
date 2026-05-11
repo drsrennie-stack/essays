@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Medicine, Like Learning, Happens in the Gray | Dr. Sharilyn Rennie</title>
+<meta name="description" content="On accountability in thinking. Why I left clinical practice for the classroom, and the kind of clinician I want you to become.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Medicine, like learning, happens in the gray.">
+<meta property="og:description" content="On accountability in thinking. Why I left clinical practice for the classroom.">
+<meta property="og:site_name" content="MedMasters Collaborative">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Medicine, like learning, happens in the gray.">
+<meta name="twitter:description" content="On accountability in thinking. Why I left clinical practice for the classroom.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #0A1322; --navy-mid: #1F2D44;
+  --ink-soft: #14202F; --ink-muted: #3D4860; --slate: #334155;
+  --gold: #D4A24C; --gold-bright: #E5B45C; --gold-text: #6E5018;
+  --terra: #C25A3E; --terra-bright: #E59575; --terra-text: #7A2F18;
+  --teal-text: #2C5F66; --plum-text: #5C2A66;
+  --rule: #B8BEC8; --rule-soft: #DCE0E6; --rule-faint: #E8EBEF;
+  --bg: #ffffff; --bg-soft: #fafaf9;
+  --shadow-card: 0 1px 3px rgba(10,19,34,0.08), 0 1px 2px rgba(10,19,34,0.05);
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Atkinson Hyperlegible', Georgia, serif;
+  --font-serif: 'Lora', Georgia, serif;
+  --font-accent: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink-soft);
+  font-family: var(--font-body); font-size: 17px; line-height: 1.7;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+.skip-link {
+  position: absolute; top: -40px; left: 0;
+  background: var(--navy); color: #fff; padding: 8px 16px; z-index: 100;
+  text-decoration: none; font-family: var(--font-display); font-weight: 600;
+}
+.skip-link:focus { top: 0; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+.bar { border-bottom: 1px solid var(--rule-soft); background: var(--bg); }
+.bar__inner {
+  max-width: 760px; margin: 0 auto; padding: 14px 24px;
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--font-display); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.16em; text-transform: uppercase;
+}
+.bar__mark { width: 6px; height: 18px; background: var(--terra); flex-shrink: 0; }
+.bar__brand { color: var(--navy); }
+.bar__sep { color: var(--rule); font-weight: 500; }
+.bar__sub { color: var(--ink-muted); }
+.bar__series {
+  margin-left: auto; color: var(--gold-text); font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 540px) {
+  .bar__sub { display: none; } .bar__sep { display: none; }
+}
+.article { max-width: 720px; margin: 0 auto; padding: 32px 24px 48px; }
+@media (min-width: 768px) {
+  .article { padding: 48px 32px 64px; max-width: 740px; }
+}
+.head { margin-bottom: 36px; padding-bottom: 28px; border-bottom: 1px solid var(--rule-soft); }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-display); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--terra-text);
+  margin: 0 0 20px;
+}
+.eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--terra); }
+.eyebrow span { color: var(--ink-muted); font-weight: 600; }
+h1.title {
+  font-family: var(--font-display);
+  font-size: clamp(34px, 5.4vw, 56px);
+  font-weight: 800; line-height: 1.05; letter-spacing: -0.025em;
+  color: var(--navy); margin: 0 0 24px;
+}
+h1.title em { font-style: normal; color: var(--terra-text); }
+.dek {
+  font-family: var(--font-serif); font-style: italic;
+  font-size: clamp(19px, 2.3vw, 23px); line-height: 1.45;
+  color: var(--ink-soft); margin: 0 0 24px; max-width: 580px;
+}
+.dek strong { font-style: normal; color: var(--navy); font-weight: 600; }
+.byline {
+  display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center;
+  font-family: var(--font-display); font-size: 13px; color: var(--ink-muted);
+}
+.byline strong { color: var(--navy); font-weight: 700; }
+.byline__sep { display: inline-block; width: 4px; height: 4px; background: var(--rule); border-radius: 50%; }
+.section { margin: 44px 0; }
+.section__eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-display); font-size: 10.5px; font-weight: 800;
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--terra-text);
+  margin: 0 0 14px;
+}
+.section__eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--terra); }
+h2.section__title {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: 800; line-height: 1.15; letter-spacing: -0.018em;
+  color: var(--navy); margin: 0 0 20px;
+}
+.section p {
+  font-family: var(--font-body); font-size: 17px; line-height: 1.7;
+  color: var(--ink-soft); margin: 0 0 18px; max-width: 620px;
+}
+.section p strong { color: var(--navy); font-weight: 700; }
+.section p:first-of-type::first-line {
+  font-family: var(--font-display); font-weight: 600; letter-spacing: 0.01em;
+}
+
+.pullquote {
+  position: relative; margin: 40px 0; padding: 36px 32px 28px 32px;
+  background: var(--gold);
+  box-shadow: 0 1px 3px rgba(10,19,34,0.08), 0 1px 2px rgba(10,19,34,0.05);
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+.pullquote::before {
+  content: "\201C"; position: absolute; top: -4px; left: 14px;
+  font-family: var(--font-serif); font-size: 88px; font-weight: 600;
+  line-height: 1; color: rgba(10, 19, 34, 0.22);
+  pointer-events: none; user-select: none;
+}
+.pullquote:hover {
+  box-shadow: 0 6px 16px rgba(10,19,34,0.10), 0 3px 6px rgba(10,19,34,0.06);
+  transform: translateY(-2px);
+}
+.pullquote p {
+  font-family: var(--font-accent); font-style: normal;
+  font-size: clamp(22px, 2.9vw, 30px); font-weight: 700;
+  line-height: 1.22; letter-spacing: -0.025em; color: var(--navy);
+  margin: 0; max-width: none; position: relative; z-index: 1;
+}
+.pullquote--white {
+  background: #ffffff;
+  box-shadow: 0 6px 16px rgba(10,19,34,0.10), 0 3px 6px rgba(10,19,34,0.06);
+}
+.pullquote--white:hover { transform: translateY(-4px); }
+.pullquote--white::before { color: var(--gold); opacity: 0.7; }
+
+.cta {
+  margin: 56px 0 24px; padding: 36px 28px;
+  background: var(--navy); color: #fff; position: relative;
+}
+.cta__eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-display); font-size: 10.5px; font-weight: 800;
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-bright);
+  margin: 0 0 14px;
+}
+.cta__eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--gold); }
+.cta h3 {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3.2vw, 28px); font-weight: 800;
+  letter-spacing: -0.018em; line-height: 1.2; color: #fff;
+  margin: 0 0 14px; max-width: 480px;
+}
+.cta p {
+  font-family: var(--font-body); font-size: 15.5px; line-height: 1.55;
+  color: #D8DEE9; margin: 0 0 22px; max-width: 520px;
+}
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--font-display); font-size: 13px; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 16px 26px; border: 2px solid var(--gold);
+  background: var(--gold); color: var(--navy); cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  min-height: 48px;
+}
+.btn:hover { background: var(--gold-bright); border-color: var(--gold-bright); }
+.btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.btn__arrow { width: 16px; height: 12px; position: relative; }
+.btn__arrow::before {
+  content: ""; position: absolute; top: 50%; left: 0;
+  width: 100%; height: 2px; background: currentColor; transform: translateY(-50%);
+}
+.btn__arrow::after {
+  content: ""; position: absolute; top: 50%; right: 0;
+  width: 7px; height: 7px;
+  border-top: 2px solid currentColor; border-right: 2px solid currentColor;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.series { margin: 56px 0 24px; padding-top: 28px; border-top: 1px solid var(--rule); }
+.series__eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--font-display); font-size: 11px; font-weight: 800;
+  letter-spacing: 0.2em; text-transform: uppercase; color: var(--terra-text);
+  margin: 0 0 24px;
+}
+.series__eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--terra); }
+.series__list { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 600px) { .series__list { grid-template-columns: 1fr 1fr; } }
+.series__item {
+  display: block; padding: 22px 24px;
+  border: 1.5px solid var(--rule-soft); background: var(--bg);
+  text-decoration: none; color: var(--ink-soft);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+.series__item:hover {
+  border-color: var(--navy);
+  box-shadow: 0 6px 16px rgba(10,19,34,0.10), 0 3px 6px rgba(10,19,34,0.06);
+  transform: translateY(-2px);
+}
+.series__item-label {
+  font-family: var(--font-display); font-size: 10.5px; font-weight: 800;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-text);
+  margin: 0 0 8px;
+}
+.series__item-title {
+  font-family: var(--font-display); font-size: 17px; font-weight: 700;
+  line-height: 1.25; letter-spacing: -0.01em; color: var(--navy);
+  margin: 0 0 6px;
+}
+.series__item-desc {
+  font-family: var(--font-body); font-size: 13px; line-height: 1.5;
+  color: var(--ink-muted); margin: 0;
+}
+
+.share {
+  margin: 24px 0 16px; padding: 20px 0;
+  border-top: 1px solid var(--rule-soft); border-bottom: 1px solid var(--rule-soft);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px;
+}
+.share__label {
+  font-family: var(--font-display); font-size: 11px; font-weight: 800;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-muted);
+}
+.share__btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-display); font-size: 12px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 9px 14px; border: 1.5px solid var(--rule);
+  background: var(--bg); color: var(--navy); cursor: pointer;
+  text-decoration: none;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.share__btn:hover { border-color: var(--navy); background: var(--bg-soft); }
+.share__btn--copied { border-color: var(--gold); background: var(--bg-soft); color: var(--gold-text); }
+.share__btn svg {
+  width: 14px; height: 14px; fill: none;
+  stroke: currentColor; stroke-width: 2;
+  stroke-linecap: square; stroke-linejoin: miter;
+}
+.foot {
+  margin-top: 32px; padding-top: 24px;
+  border-top: 1px solid var(--rule-soft);
+  font-family: var(--font-body); font-size: 13px;
+  color: var(--ink-muted); line-height: 1.55;
+}
+.foot strong { color: var(--navy); font-family: var(--font-display); font-weight: 700; }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<div class="bar" role="banner">
+  <div class="bar__inner">
+    <span class="bar__mark" aria-hidden="true"></span>
+    <span class="bar__brand">MedMasters Collaborative</span>
+    <span class="bar__sep" aria-hidden="true">·</span>
+    <span class="bar__sub">Essay</span>
+    <span class="bar__series">03 / 03</span>
+  </div>
+</div>
+
+<article class="article" id="main">
+
+  <header class="head">
+    <p class="eyebrow">On medicine and teaching <span>· 5 min read · Part 3 of 3</span></p>
+    <h1 class="title">
+      Medicine, like learning,
+      <em>happens in the gray.</em>
+    </h1>
+    <p class="dek">Why I left clinical practice for the classroom, and the kind of clinician <strong>I want you to become.</strong></p>
+    <div class="byline">
+      <span>By <strong>Dr. Sharilyn Rennie</strong></span>
+      <span class="byline__sep" aria-hidden="true"></span>
+      <span>Faculty, basic medical science</span>
+      <span class="byline__sep" aria-hidden="true"></span>
+      <span>Founder, MedMasters Collaborative</span>
+    </div>
+  </header>
+
+  <section class="section">
+    <p class="section__eyebrow">A confession</p>
+    <h2 class="section__title">I pursued an area of medicine that lives in the gray</h2>
+    <p>I have loved medicine for as long as I can remember. I have loved evidence. And I have always wrestled a little with the gray areas, because in medicine the stakes are high. This is not like getting an exam question wrong. These decisions impact people's lives.</p>
+    <p>I pursued an area of medicine that lives a little more in the gray than most. That experience is partly why I no longer practice clinically. It is also why I felt it was important for me to teach.</p>
+    <p>I was unsettled. Unsettled with people just believing what they were told without asking questions. Unsettled with practitioners perpetuating things that were not evidence-based because it was what the tribe believed. <strong>I am a tough personality. I do not let things slide.</strong></p>
+    <p>I do not regret the experience. I am not saying there is no value in what I learned. The beauty of that work was in not following a belief system. It was in learning how to interpret science and balance it with patient desires.</p>
+    <p>I came out of it convinced that the way most students are being prepared is not preparing them for medicine. It is preparing them for the exam.</p>
+  </section>
+
+  <section class="section">
+    <p class="section__eyebrow">On evidence and belief</p>
+    <h2 class="section__title">Medicine is not a belief system</h2>
+    <p>Here is how I see it. You can believe what you want, and you can choose what you want to believe. As a person, that is your right. <strong>But as a practitioner, your commitment is to provide the best medicine that the science actually supports.</strong></p>
+    <p>This does not mean belief systems do not matter, or that patient values do not matter. They do, and patients are free to choose. But that does not make science obsolete.</p>
+    <p>Sometimes that freedom to choose runs against your clinical recommendation. Those are some of the hardest conversations in medicine. You are still accountable for that patient. You may have to figure out how to work with them. You may have to educate them into a different decision, one that actually protects their health. <strong>This is much more complex than applying an algorithm.</strong></p>
+    <p>That is why I am teaching you to think, not just memorize. Someday, the patient in front of you will not fit the algorithm, and <strong>they will need you to know what to do anyway.</strong></p>
+  </section>
+
+  <section class="section">
+    <p class="section__eyebrow">What gray actually means</p>
+    <h2 class="section__title">Evidence is never as clean as it sounds</h2>
+    <p>In medicine, everything comes back to evidence. But it is never that simple. There is comfort in algorithms, in data, in protocols, in peer-reviewed outcomes. They make decisions feel safe.</p>
+    <p>But the truth is that the evidence is almost never settled, the patient in front of you is almost never the patient in the study, and the right answer almost never reveals itself in the first 90 seconds.</p>
+    <p>Working in the gray means making decisions with limited information. Or sometimes with conflicting information. Or with information that is true but coming from multiple different directions at the same time. A human being is not just one system or one disease gone awry. You are managing multiple pictures at once. That is where real thinking lives.</p>
+  </section>
+
+  <aside class="pullquote pullquote--white">
+    <p>Medicine, like learning, happens in the gray.</p>
+  </aside>
+
+  <section class="section">
+    <p class="section__eyebrow">The harder work</p>
+    <h2 class="section__title">Memorization is the easy part</h2>
+    <p>You will be asked to memorize. That is necessary. The body has too many systems and pharmacology has too many drugs and the pathways have too many enzymes for you not to. Memorizing is also the easiest part of this process.</p>
+    <p>The harder work is taking what you have memorized and building a critical thinking system on top of it. A system that helps you prioritize what is necessary while at the same time considering the human being sitting in front of you. Their goals. Their values. What they are actually capable of doing.</p>
+    <p><strong>You are dealing with science and behavior at the same time.</strong> You are dealing with conflicting ideas, conflicting problems, conflicting realities that pull the entire picture away from the textbook.</p>
+  </section>
+
+  <section class="section">
+    <p class="section__eyebrow">Where it gets real</p>
+    <h2 class="section__title">Where you earn your stripes</h2>
+    <p>The gray areas are not the exception. They are the job. The moments where the protocol applies cleanly and the algorithm gives you a clear answer, those are the easy moments. They are not where you earn your stripes.</p>
+    <p>You earn your stripes in the moments where two reasonable clinicians could disagree. Where the textbook says one thing and the patient is telling you another. Where the protocol does not fit, and someone still has to decide.</p>
+    <p>If your training has only taught you to follow algorithms and recite facts, you will freeze in those moments. <strong>That is why cognitive friction matters. That is why I teach the way I teach.</strong></p>
+  </section>
+
+  <section class="section">
+    <p class="section__eyebrow">You will not do this alone</p>
+    <h2 class="section__title">Clinical reasoning is a team sport</h2>
+    <p>Here is the other thing I want you to know about working in the gray: you will rarely do it alone. A care team does not operate in isolation. Nurses, physicians, techs, therapists, social workers, families, all bring different perspectives to a shared goal. The same principle applies in your classroom right now.</p>
+    <p>When you study with peers and you actually disagree, you are practicing the same kind of reasoning you will need in clinical care. You explain. You defend. You revise. You negotiate meaning. That friction between perspectives is where understanding deepens, and it is where real clinical teams come to the right answer.</p>
+    <p>Messy. Uncomfortable. Real. <strong>When it works, group work becomes a living model of evidence-based practice.</strong></p>
+  </section>
+
+  <section class="section">
+    <p class="section__eyebrow">What I want for you</p>
+    <h2 class="section__title">My teaching is focused on thinking</h2>
+    <p>My teaching is focused on thinking. On asking questions. On looking at the evidence, not on blindly following orders. There is room for protocols and orders. There always will be. Some clinical situations require speed and conformity, and the protocol is what protects the patient.</p>
+    <p>But there is also accountability in thinking. There is a moment, in every clinical career, where the protocol does not apply, the evidence does not point clearly, and the responsibility for what happens next sits on you. That moment is coming for you. I want you to be ready for it.</p>
+    <p>That is what cognitive friction is preparing you for. That is what every uncomfortable assignment, every group debate, every "I do not know yet, let me think" moment, is teaching you to do.</p>
+  </section>
+
+  <aside class="pullquote pullquote--white">
+    <p>There is also accountability in thinking.</p>
+  </aside>
+
+  <section class="section">
+    <p class="section__eyebrow">Final thoughts</p>
+    <h2 class="section__title">The clinician I want you to become</h2>
+    <p>I want you to be the kind of clinician who knows the protocol AND knows when to question it. Who can recite the evidence AND can recognize when the evidence does not fit the patient in front of them. Who can work the algorithm AND can sit with the discomfort when the algorithm runs out.</p>
+    <p>That is not a clinician who is afraid of the gray. <strong>That is a clinician who lives in it, thinks in it, and is willing to be accountable for what they decide there.</strong></p>
+    <p>That is what I am preparing you for. That is why your head should hurt sometimes. That is the work.</p>
+  </section>
+
+  <aside class="cta" aria-label="Take the diagnostic">
+    <p class="cta__eyebrow">Now apply this to yourself</p>
+    <h3>Your grade is data. What is it telling you?</h3>
+    <p>Like medicine, your learning is generating evidence every week. Which questions you keep missing. Which methods stop serving you. Which study sessions feel productive but never show up on the exam. If your grade is slipping, the issue is rarely effort. It is that you are not reading the data of your own learning. This 2-minute diagnostic shows you what your data is saying, and where to intercept it before the next exam.</p>
+    <a class="btn" id="cta-diagnostic" href="#" target="_top">
+      <span>Run the diagnostic</span>
+      <span class="btn__arrow" aria-hidden="true"></span>
+    </a>
+  </aside>
+
+  <nav class="series" aria-label="More from this series">
+    <p class="series__eyebrow">More from this series</p>
+    <div class="series__list">
+      <a class="series__item" href="on-cognitive-friction.html" target="_top">
+        <p class="series__item-label">Part 01</p>
+        <p class="series__item-title">Learning that sticks is effortful. And delightfully uncomfortable.</p>
+        <p class="series__item-desc">For students who are starting to wonder if they are not smart enough. An essay on struggle, learning, and the head-hurt moments that change everything.</p>
+      </a>
+      <a class="series__item" href="on-ai-and-thinking.html" target="_top">
+        <p class="series__item-label">Part 02</p>
+        <p class="series__item-title">Do you want to be educated, or do you want to be finished?</p>
+        <p class="series__item-desc">On AI as a study partner, not a shortcut. How to make the same tool that can finish your assignment refuse to let you skip a single step.</p>
+      </a>
+    </div>
+  </nav>
+
+  <div class="share" role="group" aria-label="Share this essay">
+    <span class="share__label">Share</span>
+    <button type="button" class="share__btn" id="share-copy" aria-label="Copy link">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 H17 V14 H15 V6 H9 Z M5 8 H15 V20 H5 Z"/></svg>
+      <span id="share-copy-label">Copy link</span>
+    </button>
+    <a class="share__btn" id="share-linkedin" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><line x1="7" y1="10" x2="7" y2="17"/><circle cx="7" cy="7" r="0.5" fill="currentColor" stroke="none"/><path d="M11 17 V11 M11 13 C11 11 13 11 14 11 C16 11 17 12 17 14 V17"/></svg>
+      <span>LinkedIn</span>
+    </a>
+    <a class="share__btn" id="share-x" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4 L20 20 M20 4 L4 20"/></svg>
+      <span>X</span>
+    </a>
+  </div>
+
+  <footer class="foot">
+    <p>Essay by <strong>Dr. Sharilyn Rennie</strong>, faculty in basic medical science, founder of MedMasters Collaborative. The STAT Success Cohort is the intensive intervention for students recovering failing grades in A&amp;P and related courses.</p>
+  </footer>
+
+</article>
+
+<script>
+(function() {
+  'use strict';
+  var CONFIG = {
+    DIAGNOSTIC_URL: 'https://drsrennie-stack.github.io/STAT/ap-summer-survival-diagnostic-v2.html',
+    ESSAY_URL: window.location.href
+  };
+  var $ = function(id) { return document.getElementById(id); };
+  $('cta-diagnostic').setAttribute('href', CONFIG.DIAGNOSTIC_URL);
+  var url = encodeURIComponent(CONFIG.ESSAY_URL);
+  var title = encodeURIComponent(document.title);
+  $('share-linkedin').setAttribute('href', 'https://www.linkedin.com/sharing/share-offsite/?url=' + url);
+  $('share-x').setAttribute('href', 'https://twitter.com/intent/tweet?url=' + url + '&text=' + title);
+  $('share-copy').addEventListener('click', function() {
+    var btn = $('share-copy'); var lbl = $('share-copy-label');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(CONFIG.ESSAY_URL).then(function() {
+        btn.classList.add('share__btn--copied'); lbl.textContent = 'Copied';
+        setTimeout(function() {
+          btn.classList.remove('share__btn--copied'); lbl.textContent = 'Copy link';
+        }, 2000);
+      });
+    } else {
+      var t = document.createElement('textarea'); t.value = CONFIG.ESSAY_URL;
+      document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(t);
+      lbl.textContent = 'Copied';
+      setTimeout(function() { lbl.textContent = 'Copy link'; }, 2000);
+    }
+  });
+  var frameId = window.name || 'essay_03_teaching_in_the_gray';
+  function sendHeight() {
+    var h = Math.max(document.body.scrollHeight, document.body.offsetHeight,
+      document.documentElement.scrollHeight, document.documentElement.offsetHeight);
+    if (window.parent !== window) {
+      window.parent.postMessage({ type: 'iframe-height', id: frameId, height: h }, '*');
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(sendHeight).observe(document.body);
+  }
+  window.addEventListener('load', sendHeight);
+  window.addEventListener('resize', sendHeight);
+  setTimeout(sendHeight, 200);
+})();
+</script>
+
+</body>
+</html>
